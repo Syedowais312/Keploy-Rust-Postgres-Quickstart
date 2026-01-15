@@ -92,9 +92,6 @@ Keploy replays the recorded calls and validates responses; DB calls are mocked t
 - Keploy record creates testcases under `./keploy/testcases`.
 - Keploy test prints a summary of passed/failed testcases.
 
-## Photos & Videos
-- Screenshots: PLACEHOLDER (add images showing record and test runs)
-- Demo video: PLACEHOLDER (add a short walkthrough)
 
 ## Troubleshooting
 - Postgres connection errors: verify `DATABASE_URL` and that the DB is reachable.

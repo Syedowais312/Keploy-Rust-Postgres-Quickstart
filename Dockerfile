@@ -1,4 +1,4 @@
-FROM rust:1.74 as builder
+FROM rust:latest AS builder
 WORKDIR /app
 COPY Cargo.toml .
 COPY src ./src
